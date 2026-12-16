@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Clean White Rounded Base -->
+  <rect width="512" height="512" rx="116" fill="#FFFFFF"/>
+  <rect x="8" y="8" width="496" height="496" rx="108" fill="none" stroke="#BAE6FD" stroke-width="10"/>
+  <!-- Paytm Light Blue Outer Shield -->
+  <path d="M256 68 L414 126 V246 C414 344 344 416 256 448 C168 416 98 344 98 246 V126 Z" fill="#00BAF2"/>
+  <!-- Crisp White Inner Shield -->
+  <path d="M256 106 L378 152 V244 C378 320 324 378 256 406 C188 378 134 320 134 244 V152 Z" fill="#E6F7FD"/>
+  <!-- Paytm Light Blue AI Spark Core -->
+  <path d="M256 158 L278 216 L336 238 L278 260 L256 318 L234 260 L176 238 L234 216 Z" fill="#00BAF2"/>
+  <circle cx="256" cy="238" r="15" fill="#FFFFFF"/>
+</svg>

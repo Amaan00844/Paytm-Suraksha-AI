@@ -1,0 +1,128 @@
+[
+  {
+    "policy_id": "opd_health",
+    "name": "Paytm Suraksha OPD & Diagnostics Cover",
+    "premium_display": "Rs. 29 / month",
+    "sum_insured": "Rs. 5,000 / month (Rs. 60,000 / year)",
+    "target_segment": "Consumer — Pharmacy & Hospital UPI",
+    "clauses": [
+      {
+        "clause_id": "OPD-1.1",
+        "title": "Covered OPD & Diagnostic Expenses",
+        "page": 1,
+        "text": "Covers in-person or tele-consultation fees with a registered MBBS/MD practitioner, prescribed pathology and radiology tests (blood tests, X-ray, ECG), and prescribed allopathic medicines purchased at licensed pharmacies up to Rs. 5,000 per policy month."
+      },
+      {
+        "clause_id": "OPD-2.1",
+        "title": "Zero Waiting Period for Accidental Care",
+        "page": 2,
+        "text": "Accidental injury OPD consultations and emergency diagnostic tests are covered from Day 1 with zero waiting period. General illness OPD consultations carry a 15-day initial waiting period from policy activation."
+      },
+      {
+        "clause_id": "OPD-3.1",
+        "title": "Mandatory Claim Documents",
+        "page": 3,
+        "text": "To process a cashless or reimbursement claim, the claimant must submit: (a) GST-compliant pharmacy or lab invoice with invoice number and date, (b) Registered doctor's signed prescription with MCI/NMC registration number, and (c) UPI transaction reference or payment receipt."
+      },
+      {
+        "clause_id": "OPD-4.1",
+        "title": "Permanent Exclusions",
+        "page": 4,
+        "text": "This policy does NOT cover: cosmetic or aesthetic treatments, dental scaling/whitening, over-the-counter supplements or protein powders without a doctor's prescription, spectacles/contact lenses, or non-allopathic wellness spa treatments."
+      }
+    ]
+  },
+  {
+    "policy_id": "travel_shield",
+    "name": "Paytm Instant Travel & Baggage Shield",
+    "premium_display": "Rs. 19 / trip",
+    "sum_insured": "Rs. 1,00,000 Accident + Rs. 1,000 Instant Delay Payout",
+    "target_segment": "Consumer — Train, Bus & Flight Booking",
+    "clauses": [
+      {
+        "clause_id": "TRV-1.1",
+        "title": "Parametric Instant Delay Payout",
+        "page": 1,
+        "text": "If the booked flight or express train is delayed by more than 90 minutes at departure as verified by PNR/airline feed, a flat Rs. 1,000 is credited automatically to the user's Paytm-linked UPI account without filing manual paperwork."
+      },
+      {
+        "clause_id": "TRV-2.1",
+        "title": "Checked Baggage & Missed Connection",
+        "page": 2,
+        "text": "Reimburses up to Rs. 10,000 for total loss of checked-in baggage by the carrier, subject to a Property Irregularity Report (PIR) issued by the airline or railway authority."
+      },
+      {
+        "clause_id": "TRV-3.1",
+        "title": "Exclusions",
+        "page": 3,
+        "text": "Does NOT cover delays under 90 minutes, voluntary ticket cancellation or rescheduling by the passenger, missed departures due to late arrival at the station/airport, or unverified cash purchases."
+      }
+    ]
+  },
+  {
+    "policy_id": "device_protect",
+    "name": "Paytm Gadget Screen & Liquid Shield",
+    "premium_display": "Rs. 49 / month",
+    "sum_insured": "Rs. 15,000 / year",
+    "target_segment": "Consumer — Smartphone & Electronics Purchase",
+    "clauses": [
+      {
+        "clause_id": "DEV-1.1",
+        "title": "Accidental Screen & Liquid Damage",
+        "page": 1,
+        "text": "Covers one accidental physical screen crack or liquid spill repair per policy year at authorized service centers, including free doorstep pickup and drop, up to Rs. 15,000 with a flat Rs. 299 deductible."
+      },
+      {
+        "clause_id": "DEV-2.1",
+        "title": "Waiting Period & Device Verification",
+        "page": 2,
+        "text": "Coverage begins 7 days after policy activation following an automated IMEI and front-mirror screen health check in the Paytm app. Pre-existing cracks are strictly excluded."
+      },
+      {
+        "clause_id": "DEV-3.1",
+        "title": "Exclusions & Repair Rules",
+        "page": 3,
+        "text": "Does NOT cover cosmetic scratches that do not impair touch/display, theft or loss without a police FIR, repairs performed at unauthorized local shops without prior claim approval, or intentional damage."
+      }
+    ]
+  },
+  {
+    "policy_id": "merchant_shield",
+    "name": "Paytm Vyapar Sachet Business Shield",
+    "premium_display": "Rs. 5 to Rs. 12 / day (auto-deducted from UPI settlement)",
+    "sum_insured": "Rs. 2,00,000 Stock + Device + Staff Accident",
+    "target_segment": "Merchant — Kirana, Pharmacy & Retail Soundbox",
+    "clauses": [
+      {
+        "clause_id": "MER-1.1",
+        "title": "Shop Stock & Inventory Protection",
+        "page": 1,
+        "text": "Covers physical shop inventory and fixtures at the registered Paytm Merchant address up to Rs. 1,50,000 against fire, short-circuit, flood/waterlogging, and burglary involving forcible and violent entry."
+      },
+      {
+        "clause_id": "MER-1.2",
+        "title": "Paytm Soundbox & POS Hardware Cover",
+        "page": 2,
+        "text": "Provides free 48-hour replacement for accidental damage or electrical surge failure of the merchant's Paytm Soundbox or EDC POS terminal."
+      },
+      {
+        "clause_id": "MER-2.1",
+        "title": "Staff & Owner Accident Benefit",
+        "page": 2,
+        "text": "Includes Rs. 2,00,000 accidental death/permanent disability cover and Rs. 15,000 accidental hospitalization cover for the registered merchant or one nominated shop staff member."
+      },
+      {
+        "clause_id": "MER-3.1",
+        "title": "Pay-As-You-Earn Micro-Deduction",
+        "page": 3,
+        "text": "Premium of Rs. 5/day (for daily UPI turnover under Rs. 5,000) to Rs. 12/day (for turnover up to Rs. 25,000) is deducted only on active business days when UPI settlements occur. Zero deduction on closed shop days."
+      },
+      {
+        "clause_id": "MER-4.1",
+        "title": "Merchant Exclusions & Claim Proof",
+        "page": 4,
+        "text": "Does NOT cover unexplained stock shrinkage or employee pilferage without forcible entry. Burglary or fire claims require a police FIR / Fire Brigade report and geo-tagged photos of damage within 48 hours."
+      }
+    ]
+  }
+]
