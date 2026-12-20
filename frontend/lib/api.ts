@@ -17,11 +17,47 @@ export interface Policy {
 }
 
 export interface RecommendResponse {
-  policy: Policy;
+  should_offer: boolean;
+  route_type?: "sachet" | "specialist_partner" | "low_risk_skip";
+  partner_category?: string;
+  policy: Policy | null;
+  detected_intent: string;
+  detected_merchant: string;
+  detected_amount_inr: number;
+  confidence: number;
+  risk_reason: string;
   headline: string;
   cta_note: string;
   ai_summary: string;
+  citations: PolicyClause[];
   used_llm: boolean;
+  latency_ms?: number;
+  model?: string;
+}
+
+export interface MerchantAutoFlexDay {
+  day: string;
+  upi_volume_inr: number;
+  fee_deducted_inr: number;
+  stock_cover_inr: number;
+  tier: string;
+  status: "ZERO_CHARGE_ACTIVE" | "AUTO_UPGRADED" | "CAPPED_ACTIVE" | "UNDERINSURED" | "ACTIVE";
+}
+
+export interface MerchantAutoFlexResponse {
+  auto_flex_enabled: boolean;
+  max_daily_cap_inr: number;
+  days: MerchantAutoFlexDay[];
+  summary: {
+    total_upi_inr: number;
+    total_fee_inr: number;
+    effective_fee_pct: number;
+    upgraded_days: number;
+    zero_days: number;
+    capped_days: number;
+    policy_continuity: string;
+  };
+  soundbox_flex_alert: string;
 }
 
 export interface MerchantUnderwriteResponse {
@@ -36,6 +72,11 @@ export interface MerchantUnderwriteResponse {
     soundbox_pos_replacement: string;
     staff_accident_cover_inr: number;
   };
+  top_risks: string[];
+  soundbox_script: string;
+  used_llm: boolean;
+  latency_ms?: number;
+  model?: string;
 }
 
 export interface CopilotResponse {
@@ -43,6 +84,16 @@ export interface CopilotResponse {
   citations: PolicyClause[];
   policy_name: string;
   used_llm: boolean;
+  latency_ms?: number;
+  model?: string;
+}
+
+export interface AttachedEvidenceItem {
+  filename: string;
+  category: string;
+  kind: "pdf" | "image" | "text";
+  extracted_chars: number;
+  ocr_status: string;
 }
 
 export interface ClaimPrecheckResponse {
@@ -58,14 +109,76 @@ export interface ClaimPrecheckResponse {
   missing_items: string[];
   exclusion_flags: string[];
   cited_clauses: PolicyClause[];
+  credential_checks?: {
+    gstin_format_ok: boolean;
+    gstin_note: string;
+    nmc_format_ok: boolean | null;
+    nmc_note: string;
+    live_registry_queried: boolean;
+    disclaimer: string;
+  };
+  extracted_text_preview?: string;
+  source_filename?: string | null;
+  attached_evidence?: AttachedEvidenceItem[];
   used_llm: boolean;
+  latency_ms?: number;
+  model?: string;
 }
 
-export async function postJson<T>(path: string, body: unknown): Promise<T> {
+export interface LedgerPolicy {
+  cert_id: string;
+  policy_id: string;
+  policy_name: string;
+  holder_type: string;
+  merchant_or_context: string;
+  premium_display: string;
+  sum_insured: string;
+  consent_ref: string;
+  status: "ACTIVE" | "CANCELLED";
+  created_at: string;
+}
+
+export interface LedgerClaim {
+  claim_id: string;
+  policy_id: string;
+  policy_name: string;
+  vendor_or_hospital: string;
+  amount_inr: string;
+  readiness_score: number;
+  status: string;
+  created_at: string;
+}
+
+export const API_BASE_URL = API_BASE;
+
+export interface AuditLogEntry {
+  id: number;
+  event_type: string;
+  ref_id: string;
+  detail: string;
+  created_at: string;
+}
+
+export interface LedgerResponse {
+  policies: LedgerPolicy[];
+  claims: LedgerClaim[];
+  audit_logs?: AuditLogEntry[];
+}
+
+export async function getJson<T>(path: string): Promise<T> {
+  const res = await fetch(`${API_BASE}${path}`, { cache: "no-store" });
+  if (!res.ok) {
+    const err = await res.json().catch(() => ({}));
+    throw new Error(err.detail || `Request failed (${res.status})`);
+  }
+  return res.json();
+}
+
+export async function postJson<T>(path: string, body?: unknown): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
+    body: body === undefined ? undefined : JSON.stringify(body),
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));

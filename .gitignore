@@ -20,3 +20,8 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local demo DB & build artifacts
+backend/data/*.db
+backend/bin/mac_ocr
+frontend/tsconfig.tsbuildinfo

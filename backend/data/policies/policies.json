@@ -124,5 +124,38 @@
         "text": "Does NOT cover unexplained stock shrinkage or employee pilferage without forcible entry. Burglary or fire claims require a police FIR / Fire Brigade report and geo-tagged photos of damage within 48 hours."
       }
     ]
+  },
+  {
+    "policy_id": "life_sachet",
+    "name": "Paytm Saral Jeevan Micro-Life Cover",
+    "premium_display": "Rs. 49 / month",
+    "sum_insured": "Rs. 3,00,000 Family Term Life Cover",
+    "target_segment": "Tier 2/3 Families & Gig Workers — Breadwinner Protection",
+    "clauses": [
+      {
+        "clause_id": "LIF-1.1",
+        "title": "Term Life Benefit (Natural & Accidental Death)",
+        "page": 1,
+        "text": "Pays a lump sum of Rs. 3,00,000 to the registered nominee upon death of the insured person due to accident or illness during the active policy term, with zero medical tests required up to age 45."
+      },
+      {
+        "clause_id": "LIF-2.1",
+        "title": "Waiting Period for Natural Death",
+        "page": 2,
+        "text": "Accidental death is covered from Day 1 with zero waiting period. Death due to natural illness carries a 45-day initial waiting period from policy activation."
+      },
+      {
+        "clause_id": "LIF-3.1",
+        "title": "Nominee & Mandatory Claim Documents",
+        "page": 3,
+        "text": "The nominee must submit: (a) Municipal or government-issued Death Certificate, (b) Insured and nominee KYC (Aadhaar/PAN), and (c) Nominee bank account or verified UPI details for direct payout."
+      },
+      {
+        "clause_id": "LIF-4.1",
+        "title": "Permanent Exclusions",
+        "page": 4,
+        "text": "This policy does NOT cover suicide within the first 12 months of policy activation, death resulting from participation in criminal acts or hazardous adventure sports, or deliberate misrepresentation of age or identity."
+      }
+    ]
   }
 ]

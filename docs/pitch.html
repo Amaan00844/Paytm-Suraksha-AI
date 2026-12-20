@@ -2,38 +2,42 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Paytm Suraksha AI — Hackathon Pitch</title>
+  <title>Paytm Suraksha AI — Hackathon Case Study &amp; Pitch</title>
   <style>
-    @page { size: A4 landscape; margin: 14mm; }
+    @page { size: A4 landscape; margin: 12mm; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; margin: 0; background: #fff; }
-    .slide { page-break-after: always; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px 34px; min-height: 165mm; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 16px; }
+    .slide { page-break-after: always; border: 1px solid #e2e8f0; border-radius: 12px; padding: 26px 32px; min-height: 168mm; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 16px; }
     .slide:last-child { page-break-after: auto; }
     .tag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #002970; background: #e6f7fd; padding: 4px 10px; border-radius: 99px; }
     h1 { font-size: 30px; color: #002970; margin: 12px 0 8px; }
-    h2 { font-size: 22px; color: #002970; margin: 8px 0 14px; border-bottom: 2px solid #00BAF2; padding-bottom: 6px; }
-    p, li { font-size: 14px; line-height: 1.55; color: #334155; }
-    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-    .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
-    .card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px 16px; }
-    .card h3 { margin: 0 0 6px; font-size: 15px; color: #002970; }
-    .footer { display: flex; justify-content: space-between; font-size: 11px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 10px; margin-top: 16px; }
+    h2 { font-size: 21px; color: #002970; margin: 8px 0 12px; border-bottom: 2px solid #00BAF2; padding-bottom: 6px; }
+    p, li { font-size: 13px; line-height: 1.5; color: #334155; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 13px 15px; }
+    .card h3 { margin: 0 0 6px; font-size: 14px; color: #002970; }
+    .footer { display: flex; justify-content: space-between; font-size: 11px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 8px; margin-top: 12px; }
     .highlight { color: #002970; font-weight: 700; }
+    .small { font-size: 11.5px; color: #475569; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 6px; }
+    th, td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
+    th { background: #e6f7fd; color: #002970; font-weight: 700; }
   </style>
 </head>
 <body>
 
   <div class="slide">
     <div>
-      <span class="tag">Paytm Build for India AI Hackathon — Mumbai</span>
+      <span class="tag">Paytm Build for India AI Hackathon — Mumbai · 20 Dec 2026</span>
       <h1>Paytm Suraksha AI</h1>
-      <p style="font-size:18px; color:#002970; font-weight:600;">Turning Insurance from an Ignored Afterthought into a Trusted Default</p>
-      <div class="grid3" style="margin-top:26px;">
-        <div class="card"><h3>Theme</h3><p>4. Insurance: from afterthought to default</p></div>
-        <div class="card"><h3>Core Users</h3><p>Tier 2/3 UPI Consumers &amp; Paytm Soundbox Merchants</p></div>
-        <div class="card"><h3>AI Core</h3><p>Moment Trigger + Clause-Cited RAG + Claim Pre-Check</p></div>
+      <p style="font-size:17px; color:#002970; font-weight:600;">Turning Insurance from an Ignored Afterthought into a Trusted Default</p>
+      <div class="grid3" style="margin-top:24px;">
+        <div class="card"><h3>Theme</h3><p>4. Insurance: from afterthought to default (Moment-of-Need, Tier 2+, Merchant Business)</p></div>
+        <div class="card"><h3>Live Prototype</h3><p>Free-text UPI Classifier · Clause-Cited Hindi/EN RAG · Soundbox Voice Pitch · Claim Pre-Check · SQLite Vault</p></div>
+        <div class="card"><h3>Team</h3><p>[Your Team Name] — [Member Names / Roles]</p></div>
       </div>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 1 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 1 / 8</span></div>
   </div>
 
   <div class="slide">
@@ -41,123 +45,139 @@
       <span class="tag">1. Customer &amp; Problem</span>
       <h2>Why Indians &amp; Merchants Ignore Insurance</h2>
       <div class="grid3">
-        <div class="card"><h3>Wrong Timing &amp; Friction</h3><p>Static checkboxes at checkout feel like spam. Users don't understand why they need cover at that exact moment.</p></div>
-        <div class="card"><h3>Jargon &amp; Trust Deficit</h3><p>40-page English policy PDFs hide waiting periods and exclusions, causing Tier 2/3 users to fear claim rejection.</p></div>
-        <div class="card"><h3>Unprotected Merchants</h3><p>Kirana &amp; SME shops face fire, flood, theft, and device damage daily but can't afford rigid annual lump-sum premiums.</p></div>
+        <div class="card"><h3>Wrong Timing &amp; Spam Fatigue</h3><p>Static checkout checkboxes feel like dark patterns. Low-risk spends shouldn&apos;t trigger insurance pitches — users tune them out completely.</p></div>
+        <div class="card"><h3>Jargon &amp; Claim Rejection Fear</h3><p>40-page English policy PDFs bury waiting periods and exclusions. Tier 2/3 users fear paying premiums only to be rejected on missing GSTIN or Rx proof.</p></div>
+        <div class="card"><h3>Unprotected SME Merchants</h3><p>Kirana, pharmacy &amp; mobile shops face fire, waterlogging, burglary, and Soundbox damage daily, yet cannot afford lump-sum annual premiums.</p></div>
       </div>
+      <p class="small" style="margin-top:14px;"><span class="highlight">Non-life/health penetration in Tier 2+ India remains under 4%</span> — the bottleneck isn&apos;t lack of products, it&apos;s timing, language, trust, and claim readiness.</p>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 2 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 2 / 8</span></div>
   </div>
 
   <div class="slide">
     <div>
-      <span class="tag">2. Solution &amp; AI Core</span>
-      <h2>What Changes When AI Does the Central Job</h2>
+      <span class="tag">2. The Idea &amp; AI Core</span>
+      <h2>If You Remove AI, the Product Stops Working</h2>
       <div class="grid3">
-        <div class="card"><h3>1. Moment-of-Need Trigger</h3><p>AI classifies live UPI/checkout context (Pharmacy, Travel, Electronics) and surfaces a 1-tap, ₹19–₹49 sachet cover in English or Hindi.</p></div>
-        <div class="card"><h3>2. Clause-Cited Policy Copilot</h3><p>Grounded RAG answers coverage &amp; exclusion questions strictly from policy text with clickable clause citations—never hallucinating.</p></div>
-        <div class="card"><h3>3. AI Claim Readiness Check</h3><p>Audits uploaded bills/PDFs against exclusions and mandatory docs (GSTIN, signed Rx) <em>before</em> submission to prevent rejections.</p></div>
+        <div class="card"><h3>1. Live UPI Intent Classifier</h3><p>Reads real checkout text, maps Pharmacy/Travel/Electronics to ₹19–₹49 sachets, and <strong>stays silent on low-risk spends</strong> (e.g., Swiggy ₹450) to kill spam.</p></div>
+        <div class="card"><h3>2. Clause-Cited Hindi/EN Copilot</h3><p>Grounded RAG answers coverage &amp; exclusion questions strictly from policy wording with clickable citations (<code>[OPD-4.1]</code>) — stripping any ungrounded claims.</p></div>
+        <div class="card"><h3>3. Pre-Claim Readiness Audit</h3><p>Audits invoices/PDFs/PNR feeds <em>before</em> submission to flag missing GSTIN, NMC doctor Rx, FIR/PIR docs, or permanent exclusions — stopping rejections early.</p></div>
       </div>
-      <p style="margin-top:16px;"><span class="highlight">Core AI Test:</span> Remove the AI and you are left with static checkboxes and unread 40-page PDFs—the trust and contextual relevance vanish.</p>
+      <p style="margin-top:14px;"><span class="highlight">Plus Vyapar Soundbox AI:</span> Hybrid deterministic pricing (₹5–₹12/active day) paired with AI shop-hazard reasoning and spoken Hindi/English Soundbox confirmation.</p>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 3 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 3 / 8</span></div>
   </div>
 
   <div class="slide">
     <div>
       <span class="tag">3. Merchant Distribution &amp; Right to Win</span>
-      <h2>Vyapar Sachet Shield + Why Paytm Wins</h2>
+      <h2>Why Paytm Wins Where Insurers Cannot</h2>
       <div class="grid2">
         <div class="card">
           <h3>Pay-As-You-Earn Merchant Cover</h3>
           <ul>
-            <li><span class="highlight">₹5–₹12/day</span> auto-deducted only on active UPI settlement days (₹0 on closed days).</li>
-            <li>Covers <span class="highlight">Shop Stock</span> (fire/flood/burglary), <span class="highlight">Soundbox/POS</span> (48h swap), and <span class="highlight">Staff Accident</span>.</li>
+            <li><span class="highlight">₹5–₹12/day</span> charged only on active UPI settlement days (₹0 on closed days).</li>
+            <li>Covers <span class="highlight">Stock</span> (fire/flood/burglary), <span class="highlight">Soundbox/POS</span> (48-hr free swap), and <span class="highlight">Staff Accident</span>.</li>
+            <li>Effective cost is ~<span class="highlight">0.07%–0.11%</span> of daily UPI turnover — painless vs. annual lump sum.</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Paytm's Unfair Advantage</h3>
+          <h3>Paytm&apos;s Structural Advantage</h3>
           <ul>
-            <li><span class="highlight">40M+ Merchants &amp; Soundbox</span> footprint across Tier 2/3 towns.</li>
-            <li><span class="highlight">High-frequency UPI intent</span> across health, travel, and retail.</li>
-            <li>Existing <span class="highlight">Paytm Insurance Broking Pvt. Ltd.</span> licensing &amp; insurer integrations.</li>
+            <li><span class="highlight">40M+ Merchants &amp; Soundbox</span> footprint with daily settlement rails &amp; voice trust.</li>
+            <li><span class="highlight">High-frequency UPI intent</span> across health, travel, and electronics retail.</li>
+            <li>Existing <span class="highlight">Paytm Insurance Broking Pvt. Ltd.</span> licence &amp; insurer master-policy rails.</li>
           </ul>
         </div>
       </div>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 4 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 4 / 8</span></div>
   </div>
 
   <div class="slide">
     <div>
-      <span class="tag">4. Size of Prize &amp; Business Case</span>
-      <h2>High-Margin Monetization Beyond Zero-MDR UPI</h2>
-      <div class="grid2">
-        <div class="card">
-          <h3>Addressable Market &amp; 12–24m Capture</h3>
-          <ul>
-            <li>Non-life/health penetration in Tier 2+ India remains &lt;4%.</li>
-            <li>Capturing <span class="highlight">1.5% attach rate</span> on high-intent consumer UPI/travel flows + <span class="highlight">2%</span> of active Soundbox merchants = <span class="highlight">800K+ active policies</span> in 18 months.</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Unit Economics</h3>
-          <ul>
-            <li>Zero customer acquisition cost (embedded in existing UPI/Soundbox flows).</li>
-            <li>15–20% broking/distribution commission on recurring monthly/daily sachet premiums.</li>
-            <li>Lower support/claims ops cost via AI Claim Readiness Pre-Check.</li>
-          </ul>
-        </div>
-      </div>
+      <span class="tag">4. Size of Prize &amp; 12–24 Month Capture Math</span>
+      <h2>Transparent Market Estimate (No Hand-Waving)</h2>
+      <table>
+        <thead>
+          <tr><th>Segment</th><th>Assumed Active Base</th><th>Conservative Capture (18 mo)</th><th>Active Policies / Year</th><th>Indicative Annualized Premium</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Consumer High-Intent UPI (Pharmacy/Travel/Device)</td><td>~20M monthly high-intent txns</td><td>1.5% contextual attach (vs. ~0.5% static checkbox)</td><td>~300K repeat users</td><td>~₹10.4 Cr (₹29/mo avg)</td></tr>
+          <tr><td>Active Soundbox / Vyapar Merchants</td><td>~10M active Soundbox base*</td><td>2.0% Pay-As-You-Earn opt-in</td><td>~200K merchants</td><td>~₹48.0 Cr (₹8/day × 300 active days)</td></tr>
+          <tr><td><strong>Combined 18-Month Illustrative Target</strong></td><td>—</td><td>—</td><td><strong>~500K active covers</strong></td><td><strong>~₹58 Cr GWP · ~₹9–11 Cr broking rev (15–20%)</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:10px;">*Conservative illustrative assumptions on Paytm&apos;s public merchant &amp; UPI ecosystem; actual active Soundbox &amp; high-intent txn counts would be calibrated during pilot scoping. Zero incremental CAC (embedded in existing checkout/settlement surfaces).</p>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 5 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 5 / 8</span></div>
   </div>
 
   <div class="slide">
     <div>
-      <span class="tag">5. Regulatory Realism &amp; Guardrails</span>
-      <h2>Built for IRDAI &amp; DPDP Act 2023</h2>
+      <span class="tag">5. Regulatory Realism &amp; Open Questions</span>
+      <h2>IRDAI, DPDP Act 2023 &amp; Partner Route</h2>
       <div class="grid2">
         <div class="card">
-          <h3>IRDAI &amp; Partner Route</h3>
+          <h3>Licences &amp; Safeguards (Today)</h3>
           <ul>
-            <li>Operates under <span class="highlight">Paytm Insurance Broking</span> partnering with general/health insurers (sachet master policies).</li>
-            <li><span class="highlight">Zero Dark Patterns:</span> Explicit 1-tap opt-in, never pre-checked.</li>
-            <li><span class="highlight">Anti-Mis-selling:</span> AI Copilot is strictly citation-grounded and surfaces exclusions upfront.</li>
+            <li>Distributed under <span class="highlight">Paytm Insurance Broking Pvt. Ltd.</span> via partner general/health insurers (group/sachet master policies).</li>
+            <li><span class="highlight">Zero Dark Patterns:</span> Checkbox is <strong>unchecked by default</strong> in our live prototype — explicit 1-tap opt-in &amp; 1-click cancel.</li>
+            <li><span class="highlight">DPDP Act 2023:</span> Unbundled session consent before reading payment text; transient bill parsing; verifiable consent reference ID.</li>
           </ul>
         </div>
         <div class="card">
-          <h3>DPDP Act &amp; Data Privacy</h3>
+          <h3>Open Regulatory Questions to Confirm</h3>
           <ul>
-            <li>Explicit user consent toggle before reading transaction category or bill text.</li>
-            <li>Minimal data retention; bills parsed transiently for readiness verification.</li>
+            <li><span class="highlight">Daily Deduction Rail:</span> Merchant settlement offset consent vs. NPCI UPI Autopay mandate for Pay-As-You-Earn premiums.</li>
+            <li><span class="highlight">Group vs. Individual Filing:</span> IRDAI master-policy eligibility for Soundbox-bundled micro-cover vs. individual sachet policies.</li>
+            <li><span class="highlight">AI Audit Trail:</span> Storing verbatim clause-cited transcripts per IRDAI anti-mis-selling &amp; DPDP retention limits.</li>
           </ul>
         </div>
       </div>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 6 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 6 / 8</span></div>
   </div>
 
   <div class="slide">
     <div>
-      <span class="tag">6. Smallest Test (45-Day Pilot)</span>
-      <h2>Pilot Plan &amp; Prove/Kill Metric</h2>
+      <span class="tag">6. Key Risks &amp; Mitigations</span>
+      <h2>What Could Break — And How We Guard Against It</h2>
+      <div class="grid3">
+        <div class="card"><h3>LLM Hallucination / Mis-Selling</h3><p><strong>Mitigation:</strong> Strict clause-grounded prompts, regex stripping of any fabricated citation IDs, deterministic actuarial pricing (AI never changes price), and clickable verbatim clause drawers.</p></div>
+        <div class="card"><h3>Adverse Selection &amp; Claim Fraud</h3><p><strong>Mitigation:</strong> 15-day general-illness waiting period (Day 1 only for accidents), 7-day device verification, parametric PNR feeds for travel delays, and mandatory GSTIN/NMC/FIR pre-checks.</p></div>
+        <div class="card"><h3>User Fatigue / Low Trust</h3><p><strong>Mitigation:</strong> Anti-spam intent classifier stays silent on low-risk spends (Swiggy/chai), shows exclusions honestly upfront, and communicates via plain Hindi + Soundbox audio.</p></div>
+      </div>
+    </div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 7 / 8</span></div>
+  </div>
+
+  <div class="slide">
+    <div>
+      <span class="tag">7. First Pilot (45 Days) &amp; What We Need</span>
+      <h2>Smallest Test That Proves or Kills the Idea</h2>
       <div class="grid2">
         <div class="card">
-          <h3>45-Day Controlled Pilot</h3>
+          <h3>45-Day Controlled A/B Pilot</h3>
           <ul>
-            <li><span class="highlight">Scope:</span> 2 Tier-2 cities (Nashik &amp; Indore) — 50,000 Pharmacy UPI transactions + 5,000 Kirana Soundbox merchants.</li>
-            <li><span class="highlight">A/B Test:</span> Static checkout checkbox (Control) vs. Paytm Suraksha AI Moment Card + Hindi Copilot (Treatment).</li>
+            <li><span class="highlight">Scope:</span> Nashik &amp; Indore — 50,000 Pharmacy/Travel UPI txns + 5,000 Kirana Soundbox merchants.</li>
+            <li><span class="highlight">A/B Test:</span> Static checkbox (Control) vs. Suraksha AI Moment Card + Hindi Copilot + Soundbox confirmation (Treatment).</li>
+            <li><span class="highlight">Prove / Kill Metric:</span> <strong>Contextual Attach Rate &ge; 4.5%</strong> (kill if &lt; 2.0%).</li>
+            <li><span class="highlight">Quality Guardrail:</span> <strong>First-Time Claim Pass Rate &ge; 90%</strong> &amp; complaint rate &lt; 0.3%.</li>
           </ul>
         </div>
         <div class="card">
-          <h3>The One Metric That Proves or Kills It</h3>
-          <p style="font-size:18px; color:#002970; font-weight:700; margin:8px 0;">Contextual Attach Rate &ge; 4.5%</p>
-          <p>Secondary guardrail: <span class="highlight">First-Time Claim Pass Rate &ge; 90%</span> (vs. industry ~70% due to missing docs).</p>
+          <h3>What We Need to Launch Pilot</h3>
+          <ul>
+            <li><span class="highlight">People:</span> 1 PM, 2 Backend/AI Engineers, 1 Mobile Engineer, 1 Compliance/Broking Lead.</li>
+            <li><span class="highlight">Data &amp; Infra:</span> Anonymized MCC/checkout event stream, sandbox settlement hook, DPDP Consent Manager API.</li>
+            <li><span class="highlight">Partners:</span> 1 General Insurer (Merchant/Device/Travel) + 1 Health Insurer (OPD sachet) via Paytm Insurance Broking.</li>
+            <li><span class="highlight">Budget:</span> ~₹15–20L for 45-day engineering, LLM inference, Soundbox voice localization &amp; QA.</li>
+          </ul>
         </div>
       </div>
     </div>
-    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 7 / 7</span></div>
+    <div class="footer"><span>Paytm Suraksha AI</span><span>Slide 8 / 8</span></div>
   </div>
 
 </body>

@@ -16,7 +16,7 @@ class LLMClient:
         if self._client is None or self._client.is_closed:
             self._client = httpx.AsyncClient(
                 base_url=settings.NVIDIA_BASE_URL.rstrip("/"),
-                timeout=httpx.Timeout(60.0, connect=10.0),
+                timeout=httpx.Timeout(20.0, connect=8.0),
                 headers={
                     "Authorization": f"Bearer {settings.NVIDIA_API_KEY}",
                     "Content-Type": "application/json",
@@ -33,13 +33,15 @@ class LLMClient:
         if not settings.NVIDIA_API_KEY or settings.NVIDIA_API_KEY == "your_nvidia_api_key_here":
             raise RuntimeError("NVIDIA_API_KEY is not configured in .env")
 
-        payload = {
+        payload: Dict[str, Any] = {
             "model": settings.NVIDIA_LLM_MODEL,
             "messages": messages,
             "temperature": settings.LLM_TEMPERATURE if temperature is None else temperature,
             "max_tokens": max_tokens,
             "stream": False,
         }
+        if "nemotron" in settings.NVIDIA_LLM_MODEL.lower():
+            payload["chat_template_kwargs"] = {"enable_thinking": False}
         client = self._get_client()
         resp = await client.post("/chat/completions", json=payload)
         resp.raise_for_status()
